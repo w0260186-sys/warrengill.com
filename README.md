@@ -1,6 +1,7 @@
 # Warren Gill - Personal Portfolio
 
-Personal portfolio website showcasing professional experience, resume, and cover letter.
+Personal portfolio website showcasing .
+ cover letter.
 
 ## Structure
 
